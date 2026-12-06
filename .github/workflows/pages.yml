@@ -44,7 +44,7 @@ jobs:
       - run: pnpm test
 
       - name: Check the deployment path
-        run: grep -Fq 'href="https://jknggg.github.io/github-portfolio/"' dist/index.html
+        run: grep -Fq 'href="https://jknggg.github.io/me/"' dist/index.html
 
       - uses: actions/upload-pages-artifact@v3
         with:
